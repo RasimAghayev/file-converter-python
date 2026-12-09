@@ -1,0 +1,22 @@
+# CODEOWNERS
+* @RasimAghayev
+
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+LICENSE @RasimAghayev
+CODE_OF_CONDUCT.md @RasimAghayev
+requirements.txt @RasimAghayev
+main.py @RasimAghayev
+
+/.github/ @RasimAghayev
+/.gitlab-ci.yml @RasimAghayev
+/.gitignore @RasimAghayev
+
+/file_converter/ @RasimAghayev
+/tests/ @RasimAghayev
+
+/.github/workflows/ @RasimAghayev
