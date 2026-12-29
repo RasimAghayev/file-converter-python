@@ -7,14 +7,14 @@ test:
   stage: test
   image: python:3.15-slim
   script:
-    - pip install -r requirements.txt
+    - pip install -r requirements-dev.txt
     - python -m pytest
 
 lint:
   stage: lint
   image: python:3.15-slim
   script:
-    - pip install -r requirements.txt
+    - pip install -r requirements-dev.txt
     - python -m flake8 .
 
 validate:
